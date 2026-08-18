@@ -1,0 +1,21 @@
+[Dữ liệu mẫu - Chính sách Thẻ tín dụng]
+(Tài liệu giả định, chỉ phục vụ mục đích demo kỹ thuật, không phải chính sách thật của bất kỳ ngân hàng nào)
+
+1. Điều kiện phát hành thẻ tín dụng
+Khách hàng cá nhân từ 18 tuổi trở lên, có thu nhập ổn định tối thiểu 7.000.000 VNĐ/tháng (đối với thẻ hạng Chuẩn) hoặc 20.000.000 VNĐ/tháng (đối với thẻ hạng Vàng/Bạch Kim), có lịch sử tín dụng tốt (không có nợ xấu nhóm 3 trở lên trong vòng 24 tháng gần nhất) được xem xét phát hành thẻ tín dụng.
+
+2. Hạn mức tín dụng
+Hạn mức thẻ được xét duyệt dựa trên thu nhập, lịch sử tín dụng và tài sản đảm bảo (nếu có). Hạn mức tối thiểu là 10.000.000 VNĐ và tối đa là 500.000.000 VNĐ đối với thẻ hạng cao nhất. Khách hàng có thể yêu cầu điều chỉnh hạn mức sau 6 tháng sử dụng thẻ nếu đáp ứng đủ điều kiện.
+
+3. Lãi suất và phí
+- Lãi suất áp dụng cho dư nợ thẻ tín dụng: 2,5%/tháng (tương đương khoảng 30%/năm), tính từ ngày phát sinh giao dịch nếu khách hàng không thanh toán đủ dư nợ trong kỳ sao kê.
+- Thời gian miễn lãi: tối đa 45 ngày kể từ ngày phát sinh giao dịch, áp dụng khi khách hàng thanh toán đủ 100% dư nợ trước ngày đến hạn.
+- Phí thường niên: 300.000 VNĐ/năm (thẻ Chuẩn), 800.000 VNĐ/năm (thẻ Vàng), miễn phí năm đầu tiên cho khách hàng mới.
+- Phí rút tiền mặt: 4% giá trị giao dịch, tối thiểu 100.000 VNĐ/giao dịch.
+- Phí trả chậm: 5% số tiền thanh toán tối thiểu chưa thanh toán, tối thiểu 150.000 VNĐ.
+
+4. Thanh toán tối thiểu
+Khách hàng phải thanh toán tối thiểu 5% tổng dư nợ hoặc 100.000 VNĐ (tùy giá trị nào lớn hơn) trước ngày đến hạn thanh toán ghi trên sao kê để tránh bị tính phí trả chậm và ảnh hưởng đến lịch sử tín dụng.
+
+5. Khóa thẻ và hủy thẻ
+Khách hàng có thể yêu cầu khóa thẻ tạm thời qua ứng dụng ngân hàng số hoặc tổng đài 24/7 trong trường hợp nghi ngờ mất thẻ hoặc gian lận. Yêu cầu hủy thẻ vĩnh viễn cần thực hiện tại quầy giao dịch hoặc qua văn bản, và chỉ được chấp nhận khi dư nợ thẻ đã được tất toán đầy đủ.

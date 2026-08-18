@@ -1,0 +1,20 @@
+[Dữ liệu mẫu - Hướng dẫn Mở Tài khoản Thanh toán Cá nhân]
+(Tài liệu giả định, chỉ phục vụ mục đích demo kỹ thuật, không phải chính sách thật của bất kỳ ngân hàng nào)
+
+1. Đối tượng mở tài khoản
+Công dân Việt Nam từ đủ 15 tuổi trở lên có tài sản riêng (đối với người từ 15 đến dưới 18 tuổi cần có xác nhận của người giám hộ), người nước ngoài có visa/thẻ tạm trú hợp lệ tại Việt Nam từ 6 tháng trở lên.
+
+2. Hình thức mở tài khoản
+- Mở trực tiếp tại quầy giao dịch: mang theo CCCD/hộ chiếu gốc, điền mẫu đăng ký, nhận thẻ và mã PIN trong ngày.
+- Mở trực tuyến qua ứng dụng ngân hàng số (eKYC): xác thực danh tính bằng chụp ảnh giấy tờ tùy thân và quét khuôn mặt (nhận diện sinh trắc học), không cần đến quầy, tài khoản được kích hoạt tức thì sau khi xác minh thành công.
+
+3. Loại tài khoản
+Tài khoản thanh toán tiêu chuẩn (miễn phí mở tài khoản, có thể yêu cầu số dư tối thiểu 50.000 VNĐ để duy trì), tài khoản số đẹp (có phí chọn số theo biểu phí công bố), tài khoản dành cho học sinh - sinh viên (miễn phí toàn bộ phí thường niên và phí quản lý tài khoản).
+
+4. Hạn mức giao dịch trực tuyến mặc định
+- Chuyển khoản trong hệ thống: tối đa 1.000.000.000 VNĐ/ngày.
+- Chuyển khoản liên ngân hàng (Napas 24/7): tối đa 500.000.000 VNĐ/ngày.
+- Khách hàng có thể yêu cầu điều chỉnh hạn mức thấp hơn hoặc cao hơn (trong giới hạn quy định) qua ứng dụng hoặc tại quầy.
+
+5. Đóng tài khoản
+Khách hàng có thể yêu cầu đóng tài khoản tại quầy giao dịch hoặc qua ứng dụng (đối với tài khoản không có sản phẩm liên kết như thẻ tín dụng, khoản vay đang hoạt động). Số dư còn lại sẽ được hoàn trả cho khách hàng trước khi đóng tài khoản. Tài khoản không phát sinh giao dịch trong 12 tháng và có số dư dưới mức tối thiểu có thể bị chuyển sang trạng thái không hoạt động (dormant) và cần kích hoạt lại tại quầy.

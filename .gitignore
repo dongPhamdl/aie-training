@@ -1,0 +1,21 @@
+# Môi trường & bí mật
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cache mô hình embedding tải về cục bộ
+.cache/
+
+# macOS
+.DS_Store

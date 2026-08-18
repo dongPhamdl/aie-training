@@ -1,0 +1,20 @@
+[Dữ liệu mẫu - Chính sách Bảo mật Thông tin Khách hàng]
+(Tài liệu giả định, chỉ phục vụ mục đích demo kỹ thuật, không phải chính sách thật của bất kỳ ngân hàng nào)
+
+1. Nguyên tắc chung
+Ngân hàng cam kết bảo mật tuyệt đối thông tin cá nhân và thông tin tài khoản của khách hàng, chỉ sử dụng thông tin cho mục đích cung cấp dịch vụ, đánh giá rủi ro tín dụng, phòng chống gian lận và tuân thủ quy định pháp luật. Thông tin khách hàng không được chia sẻ cho bên thứ ba nếu không có sự đồng ý của khách hàng, trừ trường hợp pháp luật yêu cầu.
+
+2. Các loại thông tin được thu thập
+Thông tin định danh (họ tên, số CCCD/hộ chiếu, ngày sinh, địa chỉ), thông tin liên hệ (số điện thoại, email), thông tin tài chính (thu nhập, lịch sử giao dịch, số dư tài khoản), và dữ liệu hành vi sử dụng dịch vụ số (lịch sử đăng nhập ứng dụng, thiết bị sử dụng).
+
+3. Xác thực giao dịch
+Đối với các giao dịch trên 10.000.000 VNĐ hoặc giao dịch có dấu hiệu bất thường, hệ thống yêu cầu xác thực hai lớp (OTP qua SMS/Smart OTP hoặc sinh trắc học vân tay/khuôn mặt). Khách hàng không được chia sẻ mã OTP, mật khẩu đăng nhập cho bất kỳ ai, kể cả nhân viên ngân hàng.
+
+4. Quyền của khách hàng đối với dữ liệu cá nhân
+Khách hàng có quyền yêu cầu tra cứu, chỉnh sửa thông tin cá nhân không chính xác, yêu cầu ngừng sử dụng dữ liệu cho mục đích tiếp thị, và yêu cầu xóa dữ liệu sau khi chấm dứt quan hệ giao dịch (trừ dữ liệu bắt buộc lưu trữ theo quy định pháp luật về phòng chống rửa tiền, tối thiểu 5 năm).
+
+5. Xử lý sự cố lộ lọt thông tin
+Trong trường hợp phát hiện hoặc nghi ngờ có sự cố lộ lọt dữ liệu khách hàng, ngân hàng có trách nhiệm: (1) khóa tạm thời các dịch vụ liên quan để ngăn chặn thiệt hại tiếp diễn, (2) thông báo cho khách hàng bị ảnh hưởng trong vòng 72 giờ, (3) báo cáo cơ quan quản lý theo quy định, (4) tiến hành điều tra nguyên nhân và khắc phục.
+
+6. Khuyến nghị bảo mật dành cho khách hàng
+Không đăng nhập ứng dụng ngân hàng trên thiết bị công cộng hoặc mạng Wi-Fi không tin cậy; đặt mật khẩu mạnh và thay đổi định kỳ; bật thông báo biến động số dư; không nhấp vào đường link lạ tự xưng là từ ngân hàng; liên hệ ngay tổng đài nếu nghi ngờ tài khoản bị xâm nhập.

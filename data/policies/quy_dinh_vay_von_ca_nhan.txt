@@ -1,0 +1,32 @@
+[Dữ liệu mẫu - Quy định Vay vốn Cá nhân]
+(Tài liệu giả định, chỉ phục vụ mục đích demo kỹ thuật, không phải chính sách thật của bất kỳ ngân hàng nào)
+
+1. Các sản phẩm vay vốn cá nhân
+Ngân hàng cung cấp 3 nhóm sản phẩm vay vốn cá nhân chính: (1) Vay tín chấp theo lương, (2) Vay thế chấp bất động sản, (3) Vay mua ô tô. Mỗi sản phẩm có điều kiện, hạn mức và lãi suất khác nhau tùy theo mục đích sử dụng vốn và tài sản đảm bảo.
+
+2. Vay tín chấp theo lương
+- Đối tượng: cán bộ, nhân viên có hợp đồng lao động không xác định thời hạn hoặc từ 12 tháng trở lên, nhận lương qua tài khoản ngân hàng.
+- Hạn mức vay: tối đa 10 lần thu nhập bình quân 3 tháng gần nhất, không vượt quá 500.000.000 VNĐ.
+- Thời hạn vay: tối đa 60 tháng.
+- Lãi suất: từ 13,5%/năm, thả nổi, điều chỉnh theo kỳ 3 tháng.
+- Không yêu cầu tài sản đảm bảo.
+
+3. Vay thế chấp bất động sản
+- Hạn mức vay: tối đa 70% giá trị tài sản thế chấp theo định giá của ngân hàng.
+- Thời hạn vay: tối đa 25 năm.
+- Lãi suất ưu đãi 6 tháng đầu: từ 7,5%/năm; sau đó áp dụng lãi suất thả nổi bằng lãi suất tiết kiệm 12 tháng cộng biên độ 3,5%/năm.
+- Tài sản thế chấp phải có giấy chứng nhận quyền sử dụng đất/sở hữu nhà hợp pháp và không có tranh chấp.
+
+4. Vay mua ô tô
+- Hạn mức vay: tối đa 80% giá trị xe (xe mới) hoặc 60% giá trị xe (xe đã qua sử dụng).
+- Thời hạn vay: tối đa 84 tháng đối với xe mới, 60 tháng đối với xe cũ.
+- Tài sản đảm bảo chính là chiếc xe được mua, đăng ký thế chấp tại cơ quan có thẩm quyền.
+
+5. Hồ sơ vay vốn cần chuẩn bị
+Chứng minh nhân dân/căn cước công dân, sổ hộ khẩu hoặc giấy xác nhận cư trú, hợp đồng lao động và sao kê lương 3 tháng gần nhất (hoặc chứng minh thu nhập khác), giấy tờ liên quan đến tài sản đảm bảo (nếu có), và phương án sử dụng vốn.
+
+6. Quy trình xét duyệt
+Bước 1: Nộp hồ sơ tại chi nhánh hoặc qua ứng dụng ngân hàng số. Bước 2: Thẩm định hồ sơ và tài sản đảm bảo (2-5 ngày làm việc). Bước 3: Phê duyệt khoản vay. Bước 4: Ký hợp đồng tín dụng và giải ngân. Thời gian xử lý trung bình từ 3 đến 7 ngày làm việc kể từ khi hồ sơ đầy đủ và hợp lệ.
+
+7. Trả nợ trước hạn
+Khách hàng có thể trả nợ trước hạn sau khi thông báo trước tối thiểu 5 ngày làm việc. Phí trả nợ trước hạn: 2% số dư nợ gốc trả trước trong 2 năm đầu, 1% trong các năm tiếp theo, miễn phí sau năm thứ 5.

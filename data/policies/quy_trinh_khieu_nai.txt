@@ -1,0 +1,23 @@
+[Dữ liệu mẫu - Quy trình Tiếp nhận và Xử lý Khiếu nại Khách hàng]
+(Tài liệu giả định, chỉ phục vụ mục đích demo kỹ thuật, không phải chính sách thật của bất kỳ ngân hàng nào)
+
+1. Các kênh tiếp nhận khiếu nại
+Khách hàng có thể gửi khiếu nại qua các kênh: (1) Tổng đài chăm sóc khách hàng 24/7, (2) Ứng dụng ngân hàng số (mục "Hỗ trợ & Khiếu nại"), (3) Quầy giao dịch tại chi nhánh, (4) Email chăm sóc khách hàng, (5) Văn bản gửi trực tiếp đến trụ sở hoặc chi nhánh.
+
+2. Thông tin cần cung cấp khi khiếu nại
+Họ tên, số điện thoại đăng ký, số tài khoản/số thẻ liên quan, mô tả chi tiết vấn đề gặp phải, thời gian phát sinh sự việc, và các chứng từ liên quan (nếu có) như ảnh chụp màn hình giao dịch, biên lai, sao kê.
+
+3. Thời gian xử lý khiếu nại
+- Khiếu nại liên quan đến giao dịch thẻ (giao dịch lỗi, không nhận được tiền tại ATM, tranh chấp giao dịch): xử lý trong vòng 5-10 ngày làm việc, có thể kéo dài đến 30 ngày nếu cần đối soát với đơn vị thanh toán quốc tế (Visa/Mastercard).
+- Khiếu nại liên quan đến chuyển khoản sai/chậm: xử lý trong vòng 3-5 ngày làm việc.
+- Khiếu nại về thái độ phục vụ, chất lượng dịch vụ: phản hồi trong vòng 48 giờ.
+- Khiếu nại về phí, lãi suất: xử lý trong vòng 5 ngày làm việc.
+
+4. Quy trình xử lý nội bộ
+Bước 1: Tiếp nhận và ghi nhận khiếu nại vào hệ thống quản lý khiếu nại (CRM), cấp mã số theo dõi cho khách hàng. Bước 2: Phân loại và chuyển đến bộ phận nghiệp vụ liên quan (Trung tâm thẻ, Phòng giao dịch, Bộ phận rủi ro...). Bước 3: Điều tra, xác minh thông tin, đối chiếu chứng từ giao dịch. Bước 4: Đưa ra kết luận và phương án xử lý (hoàn tiền, điều chỉnh, giải thích...). Bước 5: Phản hồi kết quả cho khách hàng qua kênh khách hàng đã đăng ký, đồng thời lưu trữ hồ sơ khiếu nại tối thiểu 5 năm.
+
+5. Hoàn tiền tạm thời (đối với khiếu nại giao dịch thẻ)
+Trong một số trường hợp giao dịch nghi ngờ gian lận hoặc lỗi hệ thống rõ ràng, ngân hàng có thể thực hiện hoàn tiền tạm thời cho khách hàng trong khi chờ kết quả đối soát cuối cùng, thời gian hoàn tiền tạm thời tối đa 3 ngày làm việc kể từ khi tiếp nhận đầy đủ hồ sơ.
+
+6. Khiếu nại chưa được giải quyết thỏa đáng
+Nếu khách hàng không đồng ý với kết quả xử lý, khách hàng có quyền yêu cầu xem xét lại trong vòng 15 ngày kể từ ngày nhận phản hồi, hoặc khiếu nại lên cấp quản lý cao hơn, hoặc gửi đơn đến Ngân hàng Nhà nước, cơ quan bảo vệ người tiêu dùng theo quy định pháp luật hiện hành.
